@@ -1,0 +1,71 @@
+{
+ "data": {
+  "user": {
+   "collection": {
+    "total": 240,
+    "filters": {
+     "action": [
+      {
+       "count": 3,
+       "value": "CURRENT"
+      },
+      {
+       "count": 5,
+       "value": "RECOMMEND"
+      },
+      {
+       "count": 0,
+       "value": "SHOPPING_LIST"
+      },
+      {
+       "count": 30,
+       "value": "WISH"
+      },
+      {
+       "count": 150,
+       "value": "DONE"
+      },
+      {
+       "count": 90,
+       "value": "RATING"
+      }
+     ],
+     "universe": [
+      {
+       "count": 120,
+       "value": "1"
+      },
+      {
+       "count": 60,
+       "value": "2"
+      },
+      {
+       "count": 10,
+       "value": "3"
+      },
+      {
+       "count": 35,
+       "value": "4"
+      },
+      {
+       "count": 15,
+       "value": "6"
+      }
+     ]
+    }
+   },
+   "ratingsStats": {
+    "rating1": 0,
+    "rating2": 1,
+    "rating3": 2,
+    "rating4": 3,
+    "rating5": 6,
+    "rating6": 12,
+    "rating7": 24,
+    "rating8": 26,
+    "rating9": 12,
+    "rating10": 4
+   }
+  }
+ }
+}

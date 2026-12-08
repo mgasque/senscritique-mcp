@@ -1,0 +1,146 @@
+{
+ "data": {
+  "user": {
+   "collection": {
+    "total": 5,
+    "filters": {
+     "action": [
+      {
+       "count": 3,
+       "value": "CURRENT"
+      },
+      {
+       "count": 5,
+       "value": "RECOMMEND"
+      },
+      {
+       "count": 0,
+       "value": "SHOPPING_LIST"
+      },
+      {
+       "count": 30,
+       "value": "WISH"
+      },
+      {
+       "count": 150,
+       "value": "DONE"
+      },
+      {
+       "count": 90,
+       "value": "RATING"
+      }
+     ],
+     "universe": [
+      {
+       "count": 120,
+       "value": "1"
+      },
+      {
+       "count": 60,
+       "value": "2"
+      },
+      {
+       "count": 10,
+       "value": "3"
+      },
+      {
+       "count": 35,
+       "value": "4"
+      },
+      {
+       "count": 15,
+       "value": "6"
+      }
+     ]
+    },
+    "products": [
+     {
+      "id": 64476,
+      "title": "Voyage au bout de la nuit",
+      "originalTitle": null,
+      "universe": 2,
+      "dateRelease": null,
+      "yearOfProduction": 1932,
+      "rating": 8,
+      "url": "/livre/voyage_au_bout_de_la_nuit/64476",
+      "otherUserInfos": {
+       "dateDone": null,
+       "isCurrent": false,
+       "isDone": false,
+       "isWished": true,
+       "rating": null
+      }
+     },
+     {
+      "id": 140082864,
+      "title": "Et soudain, la nuit",
+      "originalTitle": "Et soudain, la nuit",
+      "universe": 2,
+      "dateRelease": "2026-10-08",
+      "yearOfProduction": 2009,
+      "rating": 7.2,
+      "url": "/livre/et_soudain_la_nuit/140082864",
+      "otherUserInfos": {
+       "dateDone": null,
+       "isCurrent": false,
+       "isDone": false,
+       "isWished": true,
+       "rating": null
+      }
+     },
+     {
+      "id": 209456,
+      "title": "La Nuit des temps",
+      "originalTitle": null,
+      "universe": 2,
+      "dateRelease": null,
+      "yearOfProduction": 1968,
+      "rating": 7.5,
+      "url": "/livre/la_nuit_des_temps/209456",
+      "otherUserInfos": {
+       "dateDone": null,
+       "isCurrent": false,
+       "isDone": false,
+       "isWished": true,
+       "rating": null
+      }
+     },
+     {
+      "id": 37998581,
+      "title": "Une nuit avec Jean Seberg",
+      "originalTitle": "Une nuit avec Jean Seberg",
+      "universe": 2,
+      "dateRelease": "2018-09-20",
+      "yearOfProduction": 2018,
+      "rating": 7.2,
+      "url": "/livre/Une_nuit_avec_Jean_Seberg/37998581",
+      "otherUserInfos": {
+       "dateDone": null,
+       "isCurrent": false,
+       "isDone": false,
+       "isWished": true,
+       "rating": null
+      }
+     },
+     {
+      "id": 178738,
+      "title": "La Tyrannie de la nuit",
+      "originalTitle": "The Tyranny of the Night",
+      "universe": 2,
+      "dateRelease": null,
+      "yearOfProduction": 2005,
+      "rating": 7.6,
+      "url": "/livre/la_tyrannie_de_la_nuit_les_instrumentalites_de_la_nuit_tome_1/178738",
+      "otherUserInfos": {
+       "dateDone": null,
+       "isCurrent": false,
+       "isDone": false,
+       "isWished": true,
+       "rating": null
+      }
+     }
+    ]
+   }
+  }
+ }
+}

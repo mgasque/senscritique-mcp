@@ -1,0 +1,112 @@
+{
+ "data": {
+  "user": {
+   "collection": {
+    "total": 6,
+    "filters": {
+     "action": [
+      {
+       "count": 3,
+       "value": "CURRENT"
+      },
+      {
+       "count": 5,
+       "value": "RECOMMEND"
+      },
+      {
+       "count": 0,
+       "value": "SHOPPING_LIST"
+      },
+      {
+       "count": 30,
+       "value": "WISH"
+      },
+      {
+       "count": 150,
+       "value": "DONE"
+      },
+      {
+       "count": 90,
+       "value": "RATING"
+      }
+     ],
+     "universe": [
+      {
+       "count": 120,
+       "value": "1"
+      },
+      {
+       "count": 60,
+       "value": "2"
+      },
+      {
+       "count": 10,
+       "value": "3"
+      },
+      {
+       "count": 35,
+       "value": "4"
+      },
+      {
+       "count": 15,
+       "value": "6"
+      }
+     ]
+    },
+    "products": [
+     {
+      "id": 44896,
+      "title": "Central nuit",
+      "originalTitle": null,
+      "universe": 4,
+      "dateRelease": "2001-09-14",
+      "yearOfProduction": 2001,
+      "rating": 5.5,
+      "url": "/serie/central_nuit/44896",
+      "otherUserInfos": {
+       "dateDone": null,
+       "isCurrent": true,
+       "isDone": false,
+       "isWished": false,
+       "rating": null
+      }
+     },
+     {
+      "id": 46727540,
+      "title": "À moi la nuit, toi le jour",
+      "originalTitle": "The Flatshare",
+      "universe": 4,
+      "dateRelease": "2022-12-01",
+      "yearOfProduction": 2022,
+      "rating": 6.3,
+      "url": "/serie/a_moi_la_nuit_toi_le_jour/46727540",
+      "otherUserInfos": {
+       "dateDone": null,
+       "isCurrent": false,
+       "isDone": true,
+       "isWished": false,
+       "rating": null
+      }
+     },
+     {
+      "id": 40563965,
+      "title": "Les Héritiers de la nuit",
+      "originalTitle": "Nattens Arvinger",
+      "universe": 4,
+      "dateRelease": "2019-10-25",
+      "yearOfProduction": 2019,
+      "rating": 5.7,
+      "url": "/serie/les_heritiers_de_la_nuit/40563965",
+      "otherUserInfos": {
+       "dateDone": null,
+       "isCurrent": false,
+       "isDone": true,
+       "isWished": false,
+       "rating": null
+      }
+     }
+    ]
+   }
+  }
+ }
+}

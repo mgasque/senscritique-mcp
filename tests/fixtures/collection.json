@@ -1,0 +1,401 @@
+{
+ "data": {
+  "user": {
+   "collection": {
+    "total": 240,
+    "filters": {
+     "action": [
+      {
+       "count": 3,
+       "value": "CURRENT"
+      },
+      {
+       "count": 5,
+       "value": "RECOMMEND"
+      },
+      {
+       "count": 0,
+       "value": "SHOPPING_LIST"
+      },
+      {
+       "count": 30,
+       "value": "WISH"
+      },
+      {
+       "count": 150,
+       "value": "DONE"
+      },
+      {
+       "count": 90,
+       "value": "RATING"
+      }
+     ],
+     "universe": [
+      {
+       "count": 120,
+       "value": "1"
+      },
+      {
+       "count": 60,
+       "value": "2"
+      },
+      {
+       "count": 10,
+       "value": "3"
+      },
+      {
+       "count": 35,
+       "value": "4"
+      },
+      {
+       "count": 15,
+       "value": "6"
+      }
+     ]
+    },
+    "products": [
+     {
+      "id": 10584158,
+      "title": "Nuit",
+      "originalTitle": null,
+      "universe": 1,
+      "dateRelease": null,
+      "yearOfProduction": 2008,
+      "rating": null,
+      "url": "/film/nuit/10584158",
+      "otherUserInfos": {
+       "dateDone": "2024-03-09T00:00:00.000Z",
+       "isCurrent": false,
+       "isDone": true,
+       "isWished": false,
+       "rating": 8
+      }
+     },
+     {
+      "id": 40996169,
+      "title": "La Nuit où Laurier Gaudreault s’est réveillé",
+      "originalTitle": null,
+      "universe": 4,
+      "dateRelease": "2023-01-23",
+      "yearOfProduction": null,
+      "rating": 7.5,
+      "url": "/serie/la_nuit_ou_laurier_gaudreault_sest_reveille/40996169",
+      "otherUserInfos": {
+       "dateDone": null,
+       "isCurrent": false,
+       "isDone": false,
+       "isWished": true,
+       "rating": null
+      }
+     },
+     {
+      "id": 472059,
+      "title": "Nuit",
+      "originalTitle": "Nacht",
+      "universe": 2,
+      "dateRelease": null,
+      "yearOfProduction": 1964,
+      "rating": 8.2,
+      "url": "/livre/nuit/472059",
+      "otherUserInfos": {
+       "dateDone": null,
+       "isCurrent": false,
+       "isDone": true,
+       "isWished": false,
+       "rating": null
+      }
+     },
+     {
+      "id": 10524445,
+      "title": "Mourir nuit gravement à la santé",
+      "originalTitle": "Mourir nuit gravement à la santé",
+      "universe": 6,
+      "dateRelease": null,
+      "yearOfProduction": 2013,
+      "rating": 7,
+      "url": "/bd/Mourir_nuit_gravement_a_la_sante/10524445",
+      "otherUserInfos": {
+       "dateDone": null,
+       "isCurrent": true,
+       "isDone": false,
+       "isWished": false,
+       "rating": null
+      }
+     },
+     {
+      "id": 153881,
+      "title": "Pokémon Ranger : Nuit sur Almia",
+      "originalTitle": "Pokémon Ranger: Shadows of Almia",
+      "universe": 3,
+      "dateRelease": "2008-11-21",
+      "yearOfProduction": 2008,
+      "rating": 6.7,
+      "url": "/jeuvideo/pokemon_ranger_nuit_sur_almia/153881",
+      "otherUserInfos": {
+       "dateDone": null,
+       "isCurrent": false,
+       "isDone": true,
+       "isWished": false,
+       "rating": 6
+      }
+     },
+     {
+      "id": 109802078,
+      "title": "Les bottes de la nuit",
+      "originalTitle": "Les bottes de la nuit",
+      "universe": 1,
+      "dateRelease": "2024-11-24",
+      "yearOfProduction": 2024,
+      "rating": 7.3,
+      "url": "/film/les_bottes_de_la_nuit/109802078",
+      "otherUserInfos": {
+       "dateDone": "2024-03-09T00:00:00.000Z",
+       "isCurrent": false,
+       "isDone": true,
+       "isWished": false,
+       "rating": 8
+      }
+     },
+     {
+      "id": 397953,
+      "title": "Bonne nuit les petits",
+      "originalTitle": null,
+      "universe": 4,
+      "dateRelease": "1962-12-10",
+      "yearOfProduction": null,
+      "rating": 6,
+      "url": "/serie/bonne_nuit_les_petits/397953",
+      "otherUserInfos": {
+       "dateDone": null,
+       "isCurrent": false,
+       "isDone": false,
+       "isWished": true,
+       "rating": null
+      }
+     },
+     {
+      "id": 24908179,
+      "title": "Nuit",
+      "originalTitle": null,
+      "universe": 2,
+      "dateRelease": "2017-02-21",
+      "yearOfProduction": 2017,
+      "rating": 6.4,
+      "url": "/livre/nuit/24908179",
+      "otherUserInfos": {
+       "dateDone": null,
+       "isCurrent": false,
+       "isDone": true,
+       "isWished": false,
+       "rating": null
+      }
+     },
+     {
+      "id": 16135208,
+      "title": "Les démons de Mandy - La nuit des morts vivants ,tome 2",
+      "originalTitle": "Les démons de Mandy- La nuit des morts vivants , tome 2",
+      "universe": 6,
+      "dateRelease": "2015-06-17",
+      "yearOfProduction": 2015,
+      "rating": 5.4,
+      "url": "/bd/Les_demons_de_Mandy_La_nuit_des_morts_vivants_tome_2/16135208",
+      "otherUserInfos": {
+       "dateDone": null,
+       "isCurrent": true,
+       "isDone": false,
+       "isWished": false,
+       "rating": null
+      }
+     },
+     {
+      "id": 178955,
+      "title": "Pyjama Sam : Héros de la Nuit",
+      "originalTitle": null,
+      "universe": 3,
+      "dateRelease": null,
+      "yearOfProduction": 1995,
+      "rating": 7.8,
+      "url": "/jeuvideo/pyjama_sam_heros_de_la_nuit/178955",
+      "otherUserInfos": {
+       "dateDone": null,
+       "isCurrent": false,
+       "isDone": true,
+       "isWished": false,
+       "rating": 6
+      }
+     },
+     {
+      "id": 41122541,
+      "title": "bonne nuit les tipeu",
+      "originalTitle": "bonne nuit les tipeu",
+      "universe": 1,
+      "dateRelease": "2018-05-20",
+      "yearOfProduction": 2018,
+      "rating": 7.7,
+      "url": "/film/bonne_nuit_les_tipeu/41122541",
+      "otherUserInfos": {
+       "dateDone": "2024-03-09T00:00:00.000Z",
+       "isCurrent": false,
+       "isDone": true,
+       "isWished": false,
+       "rating": 8
+      }
+     },
+     {
+      "id": 452821,
+      "title": "Gargoyles : Les Anges de la nuit",
+      "originalTitle": "Gargoyles",
+      "universe": 4,
+      "dateRelease": "1994-10-24",
+      "yearOfProduction": 1994,
+      "rating": 6.8,
+      "url": "/serie/gargoyles_les_anges_de_la_nuit/452821",
+      "otherUserInfos": {
+       "dateDone": null,
+       "isCurrent": false,
+       "isDone": false,
+       "isWished": true,
+       "rating": null
+      }
+     },
+     {
+      "id": 39055329,
+      "title": "Nuit",
+      "originalTitle": null,
+      "universe": 2,
+      "dateRelease": "2009-09-24",
+      "yearOfProduction": 2009,
+      "rating": 5.9,
+      "url": "/livre/nuit/39055329",
+      "otherUserInfos": {
+       "dateDone": null,
+       "isCurrent": false,
+       "isDone": true,
+       "isWished": false,
+       "rating": null
+      }
+     },
+     {
+      "id": 32306,
+      "title": "Nuit",
+      "originalTitle": null,
+      "universe": 6,
+      "dateRelease": null,
+      "yearOfProduction": 2008,
+      "rating": null,
+      "url": "/bd/nuit/32306",
+      "otherUserInfos": {
+       "dateDone": null,
+       "isCurrent": true,
+       "isDone": false,
+       "isWished": false,
+       "rating": null
+      }
+     },
+     {
+      "id": 107183,
+      "title": "Sherlock Holmes : La Nuit des Sacrifiés",
+      "originalTitle": "Sherlock Holmes: The Awakened",
+      "universe": 3,
+      "dateRelease": "2006-11-23",
+      "yearOfProduction": 2006,
+      "rating": 6.3,
+      "url": "/jeuvideo/sherlock_holmes_la_nuit_des_sacrifies/107183",
+      "otherUserInfos": {
+       "dateDone": null,
+       "isCurrent": false,
+       "isDone": true,
+       "isWished": false,
+       "rating": 6
+      }
+     },
+     {
+      "id": 38658868,
+      "title": "La nuit est à elles",
+      "originalTitle": "La nuit est à elles : Paris 1919-1939",
+      "universe": 1,
+      "dateRelease": "2018-12-02",
+      "yearOfProduction": 2018,
+      "rating": 7.7,
+      "url": "/film/la_nuit_est_a_elles/38658868",
+      "otherUserInfos": {
+       "dateDone": "2024-03-09T00:00:00.000Z",
+       "isCurrent": false,
+       "isDone": true,
+       "isWished": false,
+       "rating": 8
+      }
+     },
+     {
+      "id": 41165038,
+      "title": "La Terre, la nuit",
+      "originalTitle": "Night on Earth",
+      "universe": 4,
+      "dateRelease": "2020-01-29",
+      "yearOfProduction": 2020,
+      "rating": 7.7,
+      "url": "/serie/la_terre_la_nuit/41165038",
+      "otherUserInfos": {
+       "dateDone": null,
+       "isCurrent": false,
+       "isDone": false,
+       "isWished": true,
+       "rating": null
+      }
+     },
+     {
+      "id": 420921,
+      "title": "Nuit d'Ambre",
+      "originalTitle": "Nuit d'Ambre",
+      "universe": 2,
+      "dateRelease": null,
+      "yearOfProduction": 1987,
+      "rating": 8.5,
+      "url": "/livre/Nuit_d_Ambre/420921",
+      "otherUserInfos": {
+       "dateDone": null,
+       "isCurrent": false,
+       "isDone": true,
+       "isWished": false,
+       "rating": null
+      }
+     },
+     {
+      "id": 366603,
+      "title": "Pourquoi cette nuit est-elle différente des autres nuits ? - Les Olives noires, tome 1",
+      "originalTitle": null,
+      "universe": 6,
+      "dateRelease": "2001-06-06",
+      "yearOfProduction": 2001,
+      "rating": 7.1,
+      "url": "/bd/pourquoi_cette_nuit_est_elle_differente_des_autres_nuits_les_olives_noires_tome_1/366603",
+      "otherUserInfos": {
+       "dateDone": null,
+       "isCurrent": true,
+       "isDone": false,
+       "isWished": false,
+       "rating": null
+      }
+     },
+     {
+      "id": 133602,
+      "title": "Gothic II : La Nuit des corbeaux",
+      "originalTitle": "Gothic II: Night of the Raven",
+      "universe": 3,
+      "dateRelease": "2005-09-09",
+      "yearOfProduction": 2005,
+      "rating": 8.4,
+      "url": "/jeuvideo/gothic_ii_la_nuit_des_corbeaux/133602",
+      "otherUserInfos": {
+       "dateDone": null,
+       "isCurrent": false,
+       "isDone": true,
+       "isWished": false,
+       "rating": 6
+      }
+     }
+    ]
+   }
+  }
+ }
+}

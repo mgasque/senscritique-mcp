@@ -1,0 +1,42 @@
+{
+ "data": {
+  "product": {
+   "id": 36054485,
+   "title": "Nuit",
+   "originalTitle": null,
+   "universe": 7,
+   "dateRelease": "2018-09-07",
+   "yearOfProduction": 2018,
+   "rating": 6.9,
+   "url": "/album/nuit/36054485",
+   "subtitle": null,
+   "category": "Album",
+   "duration": null,
+   "synopsis": "Synopsis fictif, pour les tests.",
+   "numberOfSeasons": 0,
+   "genresInfos": [],
+   "countries": [],
+   "artists": [
+    {
+     "name": "Jazzy Bazz"
+    }
+   ],
+   "authors": null,
+   "creators": null,
+   "developers": null,
+   "directors": null,
+   "pencillers": null,
+   "stats": {
+    "ratingCount": 1498
+   },
+   "otherUserInfos": {
+    "dateDone": "2024-03-09T00:00:00.000Z",
+    "isCurrent": false,
+    "isDone": true,
+    "isWished": false,
+    "rating": 8,
+    "numberEpisodeDone": 0
+   }
+  }
+ }
+}

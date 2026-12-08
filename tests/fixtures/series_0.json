@@ -1,0 +1,112 @@
+{
+ "data": {
+  "user": {
+   "collection": {
+    "total": 6,
+    "filters": {
+     "action": [
+      {
+       "count": 3,
+       "value": "CURRENT"
+      },
+      {
+       "count": 5,
+       "value": "RECOMMEND"
+      },
+      {
+       "count": 0,
+       "value": "SHOPPING_LIST"
+      },
+      {
+       "count": 30,
+       "value": "WISH"
+      },
+      {
+       "count": 150,
+       "value": "DONE"
+      },
+      {
+       "count": 90,
+       "value": "RATING"
+      }
+     ],
+     "universe": [
+      {
+       "count": 120,
+       "value": "1"
+      },
+      {
+       "count": 60,
+       "value": "2"
+      },
+      {
+       "count": 10,
+       "value": "3"
+      },
+      {
+       "count": 35,
+       "value": "4"
+      },
+      {
+       "count": 15,
+       "value": "6"
+      }
+     ]
+    },
+    "products": [
+     {
+      "id": 26702232,
+      "title": "Liar : La Nuit du mensonge",
+      "originalTitle": "Liar",
+      "universe": 4,
+      "dateRelease": "2017-09-11",
+      "yearOfProduction": 2017,
+      "rating": 6.2,
+      "url": "/serie/liar_la_nuit_du_mensonge/26702232",
+      "otherUserInfos": {
+       "dateDone": null,
+       "isCurrent": false,
+       "isDone": true,
+       "isWished": false,
+       "rating": null
+      }
+     },
+     {
+      "id": 43371747,
+      "title": "La Nuit de la Culture",
+      "originalTitle": null,
+      "universe": 4,
+      "dateRelease": "2019-01-01",
+      "yearOfProduction": null,
+      "rating": 7.9,
+      "url": "/serie/la_nuit_de_la_culture/43371747",
+      "otherUserInfos": {
+       "dateDone": null,
+       "isCurrent": false,
+       "isDone": false,
+       "isWished": true,
+       "rating": null
+      }
+     },
+     {
+      "id": 37593082,
+      "title": "Lumières dans la nuit",
+      "originalTitle": null,
+      "universe": 4,
+      "dateRelease": "2018-09-02",
+      "yearOfProduction": null,
+      "rating": 8.1,
+      "url": "/serie/lumieres_dans_la_nuit/37593082",
+      "otherUserInfos": {
+       "dateDone": "2024-03-09T00:00:00.000Z",
+       "isCurrent": false,
+       "isDone": true,
+       "isWished": false,
+       "rating": 7
+      }
+     }
+    ]
+   }
+  }
+ }
+}
